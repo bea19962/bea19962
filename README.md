@@ -19,12 +19,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
+```
   (\(\
   ( -.-)
  o_(")(") I am Banana_grill_
+```
 
-
+```
                             
 ⋆｡°✩        ✧         ˚           ✦          ⋆        ✩          ˚          ✧｡⋆          ✦
        °                   ⋆           °           ✧                 o            ⋆
@@ -38,3 +39,4 @@ Here are some ideas to get you started:
    ˚               °             ✧            ><(((°>         ˚            ✩
         ✦                ⋆            o                   ✧          ⋆｡°✩            °
 ⋆｡°✩          ˚            ✩             ✦          ˚           ⋆          ✧          ⋆｡°
+```
